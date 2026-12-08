@@ -3,17 +3,16 @@ import os
 
 ENTRY = (
     "Bitcoin trades $46,938 on 8 Dec 2026, inside its $46,046-$48,761 24h range, "
-    "consolidating 17 days before Christmas. Three checkable drivers point moderately higher. "
-    "(1) Spot ETF flows: inflows have resumed after November outflows (Farside publishes daily "
-    "figures); sustained +$200M/day prints confirm demand. "
-    "(2) Post-halving supply: the April 2024 halving cut issuance to 450 BTC/day while exchange "
-    "balances keep falling, tightening year-end supply. "
-    "(3) Macro: funding rates are neutral and year-end seasonality plus a softer dollar support "
-    "risk assets. "
-    "Christmas Day call: $52,000, range $48,000-$56,000, confidence 60%. "
-    "Assumptions: no ETF outflow shock, no macro surprise. "
-    "Wrong if: spot ETFs see >$500M/day outflows for 3 straight days, BTC breaks below $44,000, "
-    "or a macro shock hits."
+    "17 days before Christmas. Three drivers point moderately higher. "
+    "(1) Spot ETF flows: inflows resumed after November outflows (Farside daily); "
+    "sustained +$200M/day prints confirm demand. "
+    "(2) Post-halving supply: the April 2024 halving cut issuance to 450 BTC/day - only ~$21M "
+    "at current price, one strong ETF day absorbs it - while exchange balances keep falling. "
+    "(3) Macro: perpetual funding is neutral, no crowded longs, and year-end seasonality and a "
+    "softer dollar support risk assets. "
+    "Christmas Day call: $52,000 (+10.8%), range $48,000-$56,000, confidence 60%. "
+    "Assumes net-positive ETF flows, no Fed surprise before 25 Dec. "
+    "Wrong if: spot ETFs see >$500M/day outflows for 3 straight days, or BTC closes below $44,000."
 )
 
 
